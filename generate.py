@@ -469,7 +469,6 @@ SECTIONS = [
     ("experience", "EXPERIENCE", "The", "Career."),
     ("projects", "CREATIONS", "The", "Craft."),
     ("stack", "TOOLKIT", "The", "Stack."),
-    ("activity", "ACTIVITY", "The", "Numbers."),
     ("connect", "CONNECT", "Let's work", "together."),
 ]
 for i, (name, eb, h, t) in enumerate(SECTIONS):

@@ -112,17 +112,6 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,redis,docker,aws,gcp,vercel,git,github,postman&theme=dark" alt="Databases and tools" />
 </p>
 
-<!-- ═════════════════════════════ ACTIVITY ═════════════════════════════ -->
-<img src="./assets/title-activity.svg" width="100%" alt="Activity — The Numbers" />
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohitpanjikar&layout=compact&langs_count=8&bg_color=0f0f0f&title_color=ffffff&text_color=bcbcbc&border_color=2a2a2a&border_radius=20" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mohitpanjikar&background=0f0f0f&border=2a2a2a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=bcbcbc&sideLabels=8a8a8a&dates=676767&stroke=2a2a2a&border_radius=20" alt="GitHub streak" />
-</p>
-
 <!-- ═════════════════════════════ CONNECT ═════════════════════════════ -->
 <img src="./assets/title-connect.svg" width="100%" alt="Connect — Let's work together" />
 
