@@ -1,7 +1,7 @@
 <!-- ═════════════════════════════ HERO ═════════════════════════════ -->
 <p align="center">
   <a href="http://mohit-dev.tech/">
-    <img src="./assets/banner.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
+    <img src="./assets/hero-minimal.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
   </a>
 </p>
 
