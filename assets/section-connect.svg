@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" role="img" aria-label="CONNECT — Let's work together."><title>CONNECT — Let's work together.</title><style>
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.08}50%{opacity:.7}}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
+@keyframes comet{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.draw{stroke-dasharray:1;animation:draw 2s cubic-bezier(.6,0,.2,1) backwards}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) backwards}
+.fd{animation:fade 1.2s ease backwards}
+.blink{animation:blink 1s steps(1) infinite}
+.comet{stroke-dasharray:70 930;animation:comet 7s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="lns6" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="shs6" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
+  <stop offset="0" stop-color="#e2e2e2"/><stop offset=".42" stop-color="#e2e2e2"/><stop offset=".5" stop-color="#fff"/><stop offset=".58" stop-color="#e2e2e2"/><stop offset="1" stop-color="#e2e2e2"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-400 0;1000 0" dur="5s" begin="2.4000000000000004s" repeatCount="indefinite"/>
+</linearGradient></defs><g class="fu" style=""><rect x="64" y="14" width="78.4" height="28" rx="14.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="103.2" y="32.3" text-anchor="middle" font-size="12" fill="#bcbcbc">CONNECT</text></g><g transform="translate(32,88) scale(1.15)"><g>
+<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3s" begin="1.7999999999999998s" repeatCount="indefinite"/>
+<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/></path>
+</g></g><text class="sans fu" style="animation-delay:.15s" x="62" y="106" font-size="50" font-weight="600" fill="url(#shs6)">Let's work<tspan fill="#676767"> together.</tspan></text><path d="M0 129 H1200" pathLength="1" stroke="url(#lns6)" stroke-width="1.2" class="draw" style="animation-delay:.3s;animation-duration:2.6s"/></svg>

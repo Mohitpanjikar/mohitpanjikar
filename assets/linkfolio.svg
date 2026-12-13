@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="LinkFolio"><title>LinkFolio</title><style>
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.08}50%{opacity:.7}}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
+@keyframes comet{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.draw{stroke-dasharray:1;animation:draw 2s cubic-bezier(.6,0,.2,1) backwards}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) backwards}
+.fd{animation:fade 1.2s ease backwards}
+.blink{animation:blink 1s steps(1) infinite}
+.comet{stroke-dasharray:70 930;animation:comet 7s linear infinite}
+.pp{transform-box:fill-box;transform-origin:center}@keyframes lf0{0%,6%{opacity:0;transform:translateX(24px)}11%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}@keyframes lf1{0%,13%{opacity:0;transform:translateX(24px)}18%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}@keyframes lf2{0%,20%{opacity:0;transform:translateX(24px)}25%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}@keyframes lf3{0%,27%{opacity:0;transform:translateX(24px)}32%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}@keyframes lf4{0%,34%{opacity:0;transform:translateX(24px)}39%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}@keyframes tap{0%,55%{opacity:0}60%{opacity:1}70%,100%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="sheenlf" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".6" stop-color="#fff" stop-opacity=".01"/>
+</linearGradient>
+<linearGradient id="edgelf" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+</linearGradient>
+<pattern id="gridlf" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/>
+</pattern>
+<radialGradient id="fadeMasklf" cx=".3" cy=".4" r=".8">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</radialGradient>
+<mask id="gmlf"><rect width="600" height="340" fill="url(#fadeMasklf)"/></mask>
+<clipPath id="cliplf"><rect x="1.5" y="1.5" width="597" height="337" rx="30"/></clipPath>
+<filter id="glowlf" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter></defs>
+<rect x="1.5" y="1.5" width="597" height="337" rx="30" fill="#0f0f0f"/>
+<g clip-path="url(#cliplf)">
+  <rect width="600" height="340" fill="url(#gridlf)" mask="url(#gmlf)"/>
+  <rect width="600" height="340" fill="url(#sheenlf)"/>
+</g>
+<rect x="1.5" y="1.5" width="597" height="337" rx="30" fill="none" stroke="url(#edgelf)" stroke-width="1.2"/><rect class="comet" pathLength="1000" x="1.5" y="1.5" width="597" height="337" rx="30" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round" filter="url(#glowlf)"/><g class="" style=""><rect x="28" y="28" width="160.0" height="26" rx="13.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="108.0" y="45.0" text-anchor="middle" font-size="11" fill="#bcbcbc">LINK-IN-BIO PLATFORM</text></g><text class="sans" x="28" y="98" font-size="34" font-weight="700" fill="#fff">LinkFolio</text><g transform="translate(560,40) scale(0.8)"><g>
+<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/></path>
+</g></g><text class="sans" x="28" y="132" font-size="14" fill="#9a9a9a">Linktree-inspired MERN + Next.js app —</text><text class="sans" x="28" y="153" font-size="14" fill="#9a9a9a">one customizable page for all your</text><text class="sans" x="28" y="174" font-size="14" fill="#9a9a9a">links, with JWT auth, dashboards</text><text class="sans" x="28" y="195" font-size="14" fill="#9a9a9a">and social sharing.</text><g class="" style=""><rect x="28" y="230" width="74.2" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="65.1" y="246.0" text-anchor="middle" font-size="11" fill="#d0d0d0">MongoDB</text></g><g class="" style=""><rect x="109.19999999999999" y="230" width="74.2" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="146.3" y="246.0" text-anchor="middle" font-size="11" fill="#d0d0d0">Express</text></g><g class="" style=""><rect x="190.39999999999998" y="230" width="61.0" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="220.9" y="246.0" text-anchor="middle" font-size="11" fill="#d0d0d0">React</text></g><g class="" style=""><rect x="28" y="262" width="54.4" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="55.2" y="278.0" text-anchor="middle" font-size="11" fill="#d0d0d0">Node</text></g><g class="" style=""><rect x="89.4" y="262" width="74.2" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="126.5" y="278.0" text-anchor="middle" font-size="11" fill="#d0d0d0">Next.js</text></g><g class="" style=""><rect x="170.6" y="262" width="47.8" height="24" rx="12.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="194.5" y="278.0" text-anchor="middle" font-size="11" fill="#d0d0d0">JWT</text></g><g><rect x="28" y="290" width="150" height="34" rx="17" fill="#fff"/>
+<text class="sans" x="103" y="312" text-anchor="middle" font-size="13.5" font-weight="600" fill="#0f0f0f">↗  Live Project</text></g><g transform="translate(372,26)">
+<rect width="186" height="290" rx="30" fill="#141414" stroke="#fff" stroke-opacity=".25"/>
+<rect x="8" y="8" width="170" height="274" rx="23" fill="#0b0b0b"/>
+<rect x="68" y="16" width="50" height="10" rx="5" fill="#1d1d1d"/>
+<circle cx="93" cy="62" r="20" fill="#1f1f1f" stroke="#fff" stroke-opacity=".6"/>
+<text class="sans" x="93" y="67" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">MP</text>
+<text class="sans" x="93" y="100" text-anchor="middle" font-size="12" font-weight="600" fill="#e8e8e8">@mohitpanjikar</text><g style="animation:lf0 9s cubic-bezier(.2,.7,.2,1) infinite"><rect x="22" y="116" width="142" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#9a9a9a" stroke-opacity=".5" stroke-dasharray="3 3"/><text class="mono" x="93" y="132" text-anchor="middle" font-size="10.5" fill="#d8d8d8">Portfolio</text></g><g style="animation:lf1 9s cubic-bezier(.2,.7,.2,1) infinite"><rect x="22" y="147" width="142" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#9a9a9a" stroke-opacity=".5" stroke-dasharray="3 3"/><text class="mono" x="93" y="163" text-anchor="middle" font-size="10.5" fill="#d8d8d8">GitHub</text></g><g style="animation:lf2 9s cubic-bezier(.2,.7,.2,1) infinite"><rect x="22" y="178" width="142" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#9a9a9a" stroke-opacity=".5" stroke-dasharray="3 3"/><text class="mono" x="93" y="194" text-anchor="middle" font-size="10.5" fill="#d8d8d8">LinkedIn</text></g><g style="animation:lf3 9s cubic-bezier(.2,.7,.2,1) infinite"><rect x="22" y="209" width="142" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#9a9a9a" stroke-opacity=".5" stroke-dasharray="3 3"/><text class="mono" x="93" y="225" text-anchor="middle" font-size="10.5" fill="#d8d8d8">Instagram</text></g><g style="animation:lf4 9s cubic-bezier(.2,.7,.2,1) infinite"><rect x="22" y="240" width="142" height="24" rx="12" fill="#fff" fill-opacity=".06" stroke="#9a9a9a" stroke-opacity=".5" stroke-dasharray="3 3"/><text class="mono" x="93" y="256" text-anchor="middle" font-size="10.5" fill="#d8d8d8">YouTube</text></g><circle cx="93" cy="159" r="6" fill="#fff" style="animation:tap 9s infinite"/>
+<circle cx="93" cy="159" r="6" fill="none" stroke="#fff" opacity="0">
+  <animate attributeName="r" values="6;6;30" keyTimes="0;.6;.72" dur="9s" repeatCount="indefinite"/>
+  <animate attributeName="opacity" values="0;0;.8;0;0" keyTimes="0;.6;.61;.72;1" dur="9s" repeatCount="indefinite"/></circle>
+</g></svg>

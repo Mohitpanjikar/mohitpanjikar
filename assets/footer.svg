@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Footer ornament"><title>Footer ornament</title><style>
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.08}50%{opacity:.7}}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
+@keyframes comet{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.draw{stroke-dasharray:1;animation:draw 2s cubic-bezier(.6,0,.2,1) backwards}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) backwards}
+.fd{animation:fade 1.2s ease backwards}
+.blink{animation:blink 1s steps(1) infinite}
+.comet{stroke-dasharray:70 930;animation:comet 7s linear infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="sheenf" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".6" stop-color="#fff" stop-opacity=".01"/>
+</linearGradient>
+<linearGradient id="edgef" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+</linearGradient>
+<pattern id="gridf" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/>
+</pattern>
+<radialGradient id="fadeMaskf" cx=".3" cy=".4" r=".8">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</radialGradient>
+<mask id="gmf"><rect width="1200" height="330" fill="url(#fadeMaskf)"/></mask>
+<clipPath id="clipf"><rect x="1.5" y="1.5" width="1197" height="327" rx="30"/></clipPath>
+<filter id="glowf" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter><linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
+<radialGradient id="halo"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><circle cx="600" cy="160" r="170" fill="url(#halo)"/><g transform="translate(600,160)"><g><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(0.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(22.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(45.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(67.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(90.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(112.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(135.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(157.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(180.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(202.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(225.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(247.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(270.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(292.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(315.0)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><path d="M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z" transform="rotate(337.5)" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/><animateTransform attributeName="transform" type="rotate" values="0;360" dur="60s" repeatCount="indefinite"/></g><circle r="150" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="1 7"><animateTransform attributeName="transform" type="rotate" values="360;0" dur="90s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(600,160) scale(0.42)">
+  <circle r="0" fill="none" stroke="#fff" stroke-opacity=".14" stroke-dasharray="2 9">
+    <animateTransform attributeName="transform" type="rotate" values="0;360" dur="40s" repeatCount="indefinite"/></circle>
+  <circle r="0" fill="none" stroke="#fff" stroke-opacity=".07"/>
+  <g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"/>
+    <circle cx="104" r="3.5" fill="#fff" filter="url(#glowf)"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="14s" repeatCount="indefinite"/>
+    <circle cx="-122" r="2.2" fill="#bcbcbc"/></g>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" fill="#151515" class="fd" style="animation-delay:.6s"/>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" fill="url(#sheenf)"/>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" pathLength="1" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M-42,38 V-34 L-14,4 L14,-34 V38 M14,-34 H30 A20,20 0 0 1 30,6 H14" pathLength="1" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" />
+  <g transform="translate(60,-62) scale(1.0)"><g>
+<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/></path>
+</g></g>
+</g><circle cx="200" cy="80" r="1.2" fill="#fff" style="animation:twinkle 2.5s ease-in-out 0.00s infinite"/><circle cx="330" cy="230" r="1" fill="#fff" style="animation:twinkle 3.5s ease-in-out 0.37s infinite"/><circle cx="900" cy="60" r="1.4" fill="#fff" style="animation:twinkle 4.5s ease-in-out 0.74s infinite"/><circle cx="1010" cy="250" r="1" fill="#fff" style="animation:twinkle 5.5s ease-in-out 1.11s infinite"/><circle cx="120" cy="200" r="0.9" fill="#fff" style="animation:twinkle 2.5s ease-in-out 1.48s infinite"/><circle cx="1080" cy="140" r="1.2" fill="#fff" style="animation:twinkle 3.5s ease-in-out 1.85s infinite"/><text class="mono" x="600" y="318" text-anchor="middle" font-size="12" fill="#676767" letter-spacing="3">THANKS FOR SCROLLING ✦ SEE YOU IN THE COMMITS</text></svg>

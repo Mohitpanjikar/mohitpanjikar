@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-label="Mohit Panjikar — Software Developer"><title>Mohit Panjikar — Software Developer</title><style>
+.sans{font-family:'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.08}50%{opacity:.7}}
+@keyframes pulse{0%{r:4;opacity:.9}100%{r:14;opacity:0}}
+@keyframes comet{from{stroke-dashoffset:0}to{stroke-dashoffset:-1000}}
+.draw{stroke-dasharray:1;animation:draw 2s cubic-bezier(.6,0,.2,1) backwards}
+.fu{animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) backwards}
+.fd{animation:fade 1.2s ease backwards}
+.blink{animation:blink 1s steps(1) infinite}
+.comet{stroke-dasharray:70 930;animation:comet 7s linear infinite}
+
+@keyframes role{0%{opacity:0;transform:translateY(16px)}4%,21%{opacity:1;transform:none}25%,100%{opacity:0;transform:translateY(-16px)}}
+.role{opacity:0;animation:role 12s cubic-bezier(.2,.7,.2,1) infinite}
+@keyframes type{0%{width:0}35%,85%{width:560px}100%{width:0}}
+.typer{animation:type 9s steps(32) infinite}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,-20px)}}
+.drift{animation:drift 12s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.role.r0{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>
+<linearGradient id="sheenh" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".10"/><stop offset=".6" stop-color="#fff" stop-opacity=".01"/>
+</linearGradient>
+<linearGradient id="edgeh" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity=".06"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".18"/>
+</linearGradient>
+<pattern id="gridh" width="40" height="40" patternUnits="userSpaceOnUse">
+  <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/>
+</pattern>
+<radialGradient id="fadeMaskh" cx=".3" cy=".4" r=".8">
+  <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/>
+</radialGradient>
+<mask id="gmh"><rect width="1200" height="440" fill="url(#fadeMaskh)"/></mask>
+<clipPath id="cliph"><rect x="1.5" y="1.5" width="1197" height="437" rx="30"/></clipPath>
+<filter id="glowh" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0">
+  <stop offset="0" stop-color="#d6d6d6"/><stop offset=".42" stop-color="#d6d6d6"/><stop offset=".5" stop-color="#fff"/>
+  <stop offset=".58" stop-color="#d6d6d6"/><stop offset="1" stop-color="#d6d6d6"/>
+  <animateTransform attributeName="gradientTransform" type="translate" values="-500 0;1300 0" dur="4.5s" repeatCount="indefinite"/>
+</linearGradient>
+<radialGradient id="spot"><stop offset="0" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="typeclip"><rect class="typer" x="390" y="100" width="560" height="40"/></clipPath>
+</defs>
+<rect x="1.5" y="1.5" width="1197" height="437" rx="30" fill="#0f0f0f"/>
+<g clip-path="url(#cliph)">
+  <rect width="1200" height="440" fill="url(#gridh)" mask="url(#gmh)"/>
+  <rect width="1200" height="440" fill="url(#sheenh)"/>
+</g>
+<rect x="1.5" y="1.5" width="1197" height="437" rx="30" fill="none" stroke="url(#edgeh)" stroke-width="1.2"/><rect class="comet" pathLength="1000" x="1.5" y="1.5" width="1197" height="437" rx="30" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="1.6" stroke-linecap="round" filter="url(#glowh)"/><g clip-path="url(#cliph)"><ellipse class="drift" cx="210" cy="220" rx="260" ry="200" fill="url(#spot)"/></g><circle cx="60" cy="60" r="1.2" fill="#fff" style="animation:twinkle 2.5s ease-in-out 0.00s infinite"/><circle cx="330" cy="40" r="1" fill="#fff" style="animation:twinkle 3.5s ease-in-out 0.37s infinite"/><circle cx="1120" cy="70" r="1.4" fill="#fff" style="animation:twinkle 4.5s ease-in-out 0.74s infinite"/><circle cx="1160" cy="380" r="1" fill="#fff" style="animation:twinkle 5.5s ease-in-out 1.11s infinite"/><circle cx="620" cy="30" r="0.9" fill="#fff" style="animation:twinkle 2.5s ease-in-out 1.48s infinite"/><circle cx="980" cy="410" r="1.2" fill="#fff" style="animation:twinkle 3.5s ease-in-out 1.85s infinite"/><circle cx="90" cy="390" r="1" fill="#fff" style="animation:twinkle 4.5s ease-in-out 2.22s infinite"/><circle cx="300" cy="400" r="1.3" fill="#fff" style="animation:twinkle 5.5s ease-in-out 2.59s infinite"/><circle cx="1060" cy="210" r="0.9" fill="#fff" style="animation:twinkle 2.5s ease-in-out 2.96s infinite"/><circle cx="760" cy="420" r="1" fill="#fff" style="animation:twinkle 3.5s ease-in-out 3.33s infinite"/>
+<g transform="translate(200,220) scale(1.0)">
+  <circle r="122" fill="none" stroke="#fff" stroke-opacity=".14" stroke-dasharray="2 9">
+    <animateTransform attributeName="transform" type="rotate" values="0;360" dur="40s" repeatCount="indefinite"/></circle>
+  <circle r="104" fill="none" stroke="#fff" stroke-opacity=".07"/>
+  <g><animateTransform attributeName="transform" type="rotate" values="0;360" dur="9s" repeatCount="indefinite"/>
+    <circle cx="104" r="3.5" fill="#fff" filter="url(#glowh)"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" values="360;0" dur="14s" repeatCount="indefinite"/>
+    <circle cx="-122" r="2.2" fill="#bcbcbc"/></g>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" fill="#151515" class="fd" style="animation-delay:.6s"/>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" fill="url(#sheenh)"/>
+  <path d="M0,-80 L69.3,-40 L69.3,40 L0,80 L-69.3,40 L-69.3,-40Z" pathLength="1" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" class="draw" style="animation-delay:.2s"/>
+  <path d="M-42,38 V-34 L-14,4 L14,-34 V38 M14,-34 H30 A20,20 0 0 1 30,6 H14" pathLength="1" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" class="draw" style="animation-delay:1s;animation-duration:2.2s"/>
+  <g transform="translate(60,-62) scale(1.0)"><g>
+<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/></path>
+</g></g>
+</g><g class="fu" style="animation-delay:.3s">
+<rect x="390" y="48" width="238" height="30" rx="15" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".35" stroke-dasharray="4 3"/>
+<circle cx="408" cy="63" r="4" fill="#fff"/><circle cx="408" cy="63" r="4" fill="none" stroke="#fff" style="animation:pulse 1.6s ease-out infinite"/>
+<text class="mono" x="422" y="67.5" font-size="12" fill="#bcbcbc" letter-spacing="1">OPEN TO OPPORTUNITIES</text></g>
+<text class="mono fu" style="animation-delay:.4s" x="1160" y="67.5" text-anchor="end" font-size="12" fill="#676767" letter-spacing="1">mohit-dev.tech ↗</text><g clip-path="url(#typeclip)"><text class="mono" x="390" y="126" font-size="14" fill="#8a8a8a" letter-spacing="3"
+ textLength="545">SOFTWARE DEVELOPER · WINJIT TECHNOLOGIES</text></g><text class="sans fu" style="animation-delay:.5s" x="386" y="204" font-size="72" font-weight="700"
+ fill="url(#shine)" textLength="520" lengthAdjust="spacingAndGlyphs">Mohit Panjikar</text><g transform="translate(938,160) scale(1.3)"><g>
+<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="2.5s" begin="0.5s" repeatCount="indefinite"/>
+<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="5.0s" repeatCount="indefinite"/></path>
+</g></g><text class="sans role r0" style="animation-delay:0s" x="390" y="252" font-size="26" fill="#bcbcbc"><tspan fill="#676767">→ </tspan>Full-Stack Developer</text><text class="sans role r1" style="animation-delay:3s" x="390" y="252" font-size="26" fill="#bcbcbc"><tspan fill="#676767">→ </tspan>Banking Portals · .NET · React · Oracle</text><text class="sans role r2" style="animation-delay:6s" x="390" y="252" font-size="26" fill="#bcbcbc"><tspan fill="#676767">→ </tspan>Mentor to 500+ DSA students</text><text class="sans role r3" style="animation-delay:9s" x="390" y="252" font-size="26" fill="#bcbcbc"><tspan fill="#676767">→ </tspan>Building from first principles</text><text class="sans fu" style="animation-delay:.8s" x="390" y="292" font-size="15.5" fill="#7c7c7c">Shipping the City Union Bank admin portal by day — side projects by night.</text><g class="fu" style="animation-delay:1.00s"><rect x="390" y="316" width="58.0" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="419.0" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">.NET</text></g><g class="fu" style="animation-delay:1.08s"><rect x="457.0" y="316" width="65.5" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="489.8" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">React</text></g><g class="fu" style="animation-delay:1.16s"><rect x="531.5" y="316" width="80.5" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="571.8" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">Node.js</text></g><g class="fu" style="animation-delay:1.24s"><rect x="621.0" y="316" width="73.0" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="657.5" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">Oracle</text></g><g class="fu" style="animation-delay:1.32s"><rect x="703.0" y="316" width="65.5" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="735.8" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">Redis</text></g><g class="fu" style="animation-delay:1.40s"><rect x="777.5" y="316" width="73.0" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="814.0" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">Docker</text></g><g class="fu" style="animation-delay:1.48s"><rect x="859.5" y="316" width="110.5" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="914.8" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">Spring Boot</text></g><g class="fu" style="animation-delay:1.56s"><rect x="979.0" y="316" width="50.5" height="30" rx="15.0" fill="#fff" fill-opacity=".05" stroke="#989898" stroke-opacity=".5" stroke-dasharray="4 3"/><text class="mono" x="1004.2" y="335.5" text-anchor="middle" font-size="12.5" fill="#d8d8d8">AWS</text></g><defs><clipPath id="cmdclip"><rect x="482" y="368" height="30" width="0">
+<animate attributeName="width" values="0;0;275;275;0" keyTimes="0;.1;.45;.9;1" dur="8s" repeatCount="indefinite"/></rect></clipPath></defs>
+<text class="mono" x="390" y="390" font-size="13" fill="#676767">~/mohit <tspan fill="#fff">❯</tspan></text>
+<text class="mono" clip-path="url(#cmdclip)" x="482" y="390" font-size="13" fill="#d8d8d8">git commit -m "ship it" &amp;&amp; git push</text>
+<rect class="blink" x="482" y="378" width="8" height="15" fill="#fff">
+<animate attributeName="x" values="482;482;757;757;482" keyTimes="0;.1;.45;.9;1" dur="8s" repeatCount="indefinite"/></rect></svg>
