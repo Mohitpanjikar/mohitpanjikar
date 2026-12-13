@@ -64,7 +64,7 @@ def card_defs(uid, w, h, r=30):
 </filter>"""
 
 
-def card_shell(uid, w, h, r=30, comet=True):
+def card_shell(uid, w, h, r=30, comet=False):
     s = f"""
 <rect x="1.5" y="1.5" width="{w-3}" height="{h-3}" rx="{r}" fill="#0f0f0f"/>
 <g clip-path="url(#clip{uid})">
@@ -255,8 +255,7 @@ def section(eyebrow, head, tail, idx):
   <stop offset="0" stop-color="#e2e2e2"/><stop offset=".42" stop-color="#e2e2e2"/><stop offset=".5" stop-color="#fff"/><stop offset=".58" stop-color="#e2e2e2"/><stop offset="1" stop-color="#e2e2e2"/>
   <animateTransform attributeName="gradientTransform" type="translate" values="-400 0;1000 0" dur="5s" begin="{idx*0.4}s" repeatCount="indefinite"/>
 </linearGradient></defs>"""
-    body += sparkle(32, 52, 1.15, 3, idx * 0.3)
-    body += (f'<text class="sans fu" style="animation-delay:.15s" x="62" y="70" font-size="50" font-weight="600" '
+    body += (f'<text class="sans fu" style="animation-delay:.15s" x="4" y="70" font-size="50" font-weight="600" '
              f'fill="url(#sh{u})">{escape(head)}<tspan fill="#676767"> {escape(tail)}</tspan></text>')
     body += (f'<path d="M0 93 H1200" pathLength="1" stroke="url(#ln{u})" stroke-width="1.2" class="draw" '
              f'style="animation-delay:.3s;animation-duration:2.6s"/>')
@@ -459,10 +458,10 @@ def footer():
 
 
 FILES = {
-    "hero.svg": header(),
+    "banner.svg": header(),
     "stack-marquee.svg": marquee(),
-    "linkfolio.svg": linkfolio(),
-    "commitchain.svg": commitchain(),
+    "project-linkfolio.svg": linkfolio(),
+    "project-commitchain.svg": commitchain(),
     "footer.svg": footer(),
 }
 SECTIONS = [
@@ -474,7 +473,7 @@ SECTIONS = [
     ("connect", "CONNECT", "Let's work", "together."),
 ]
 for i, (name, eb, h, t) in enumerate(SECTIONS):
-    FILES[f"heading-{name}.svg"] = section(eb, h, t, i)
+    FILES[f"title-{name}.svg"] = section(eb, h, t, i)
 
 for name, content in FILES.items():
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:

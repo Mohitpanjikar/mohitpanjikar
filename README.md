@@ -1,7 +1,7 @@
 <!-- ═════════════════════════════ HERO ═════════════════════════════ -->
 <p align="center">
   <a href="http://mohit-dev.tech/">
-    <img src="./assets/hero.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
+    <img src="./assets/banner.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
 </p>
 
 <!-- ═════════════════════════════ ABOUT ═════════════════════════════ -->
-<img src="./assets/heading-about.svg" width="100%" alt="About me — The Story" />
+<img src="./assets/title-about.svg" width="100%" alt="About me — The Story" />
 
 <table>
   <tr>
@@ -41,7 +41,7 @@
 </table>
 
 <!-- ═════════════════════════════ EXPERIENCE ═════════════════════════════ -->
-<img src="./assets/heading-experience.svg" width="100%" alt="Experience — The Career" />
+<img src="./assets/title-experience.svg" width="100%" alt="Experience — The Career" />
 
 <table>
   <tr>
@@ -73,7 +73,7 @@
 </table>
 
 <details>
-  <summary><b>✦ Earlier experience</b></summary>
+  <summary><b>Earlier experience</b></summary>
   <br/>
 
   **EliteBridge India**, SDE Intern (May 2023 – Jul 2023): built a sales &amp; purchase tracking system (+35% data accuracy) and a real-time stock alert system (−25% stockouts). `C++` `Qt` `MySQL`
@@ -82,15 +82,15 @@
 </details>
 
 <!-- ═════════════════════════════ PROJECTS ═════════════════════════════ -->
-<img src="./assets/heading-projects.svg" width="100%" alt="Creations — The Craft" />
+<img src="./assets/title-projects.svg" width="100%" alt="Creations — The Craft" />
 
 <p align="center">
-  <a href="https://github.com/Mohitpanjikar/CommitChain"><img src="./assets/commitchain.svg" width="49%" alt="CommitChain — view repo" /></a>
-  <a href="https://linkfolioo.netlify.app/"><img src="./assets/linkfolio.svg" width="49%" alt="LinkFolio — live project" /></a>
+  <a href="https://github.com/Mohitpanjikar/CommitChain"><img src="./assets/project-commitchain.svg" width="49%" alt="CommitChain — view repo" /></a>
+  <a href="https://linkfolioo.netlify.app/"><img src="./assets/project-linkfolio.svg" width="49%" alt="LinkFolio — live project" /></a>
 </p>
 
 <details>
-  <summary><b>✦ Under the hood</b></summary>
+  <summary><b>Under the hood</b></summary>
   <br/>
 
   **CommitChain**: a modular version control system with streamlined project init, change tracking, task prioritization and built-in team coordination. [Repo ↗](https://github.com/Mohitpanjikar/CommitChain)
@@ -101,7 +101,7 @@
 </details>
 
 <!-- ═════════════════════════════ STACK ═════════════════════════════ -->
-<img src="./assets/heading-stack.svg" width="100%" alt="Toolkit — The Stack" />
+<img src="./assets/title-stack.svg" width="100%" alt="Toolkit — The Stack" />
 
 <p align="center">
   <img src="./assets/stack-marquee.svg" width="100%" alt="Tech stack marquee" />
@@ -113,7 +113,7 @@
 </p>
 
 <!-- ═════════════════════════════ ACTIVITY ═════════════════════════════ -->
-<img src="./assets/heading-activity.svg" width="100%" alt="Activity — The Numbers" />
+<img src="./assets/title-activity.svg" width="100%" alt="Activity — The Numbers" />
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohitpanjikar&layout=compact&langs_count=8&bg_color=0f0f0f&title_color=ffffff&text_color=bcbcbc&border_color=2a2a2a&border_radius=20" alt="Top languages" />
@@ -124,7 +124,7 @@
 </p>
 
 <!-- ═════════════════════════════ CONNECT ═════════════════════════════ -->
-<img src="./assets/heading-connect.svg" width="100%" alt="Connect — Let's work together" />
+<img src="./assets/title-connect.svg" width="100%" alt="Connect — Let's work together" />
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for scrolling" />

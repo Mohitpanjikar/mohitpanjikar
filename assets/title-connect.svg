@@ -18,7 +18,4 @@
 <linearGradient id="shs5" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
   <stop offset="0" stop-color="#e2e2e2"/><stop offset=".42" stop-color="#e2e2e2"/><stop offset=".5" stop-color="#fff"/><stop offset=".58" stop-color="#e2e2e2"/><stop offset="1" stop-color="#e2e2e2"/>
   <animateTransform attributeName="gradientTransform" type="translate" values="-400 0;1000 0" dur="5s" begin="2.0s" repeatCount="indefinite"/>
-</linearGradient></defs><g transform="translate(32,52) scale(1.15)"><g>
-<animateTransform attributeName="transform" type="scale" values="1;1.35;1" dur="3s" begin="1.5s" repeatCount="indefinite"/>
-<path d="M0,-12 C1.6,-2.2 2.2,-1.6 12,0 C2.2,1.6 1.6,2.2 0,12 C-1.6,2.2 -2.2,1.6 -12,0 C-2.2,-1.6 -1.6,-2.2 0,-12Z" fill="#fff"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="6s" repeatCount="indefinite"/></path>
-</g></g><text class="sans fu" style="animation-delay:.15s" x="62" y="70" font-size="50" font-weight="600" fill="url(#shs5)">Let's work<tspan fill="#676767"> together.</tspan></text><path d="M0 93 H1200" pathLength="1" stroke="url(#lns5)" stroke-width="1.2" class="draw" style="animation-delay:.3s;animation-duration:2.6s"/></svg>
+</linearGradient></defs><text class="sans fu" style="animation-delay:.15s" x="4" y="70" font-size="50" font-weight="600" fill="url(#shs5)">Let's work<tspan fill="#676767"> together.</tspan></text><path d="M0 93 H1200" pathLength="1" stroke="url(#lns5)" stroke-width="1.2" class="draw" style="animation-delay:.3s;animation-duration:2.6s"/></svg>
