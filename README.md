@@ -1,7 +1,7 @@
 <!-- ═════════════════════════════ HERO ═════════════════════════════ -->
 <p align="center">
   <a href="http://mohit-dev.tech/">
-    <img src="./assets/header.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
+    <img src="./assets/hero.svg" width="100%" alt="Mohit Panjikar — AI Engineer, Claude Certified" />
   </a>
 </p>
 
@@ -111,7 +111,7 @@
 <img src="./assets/section-stack.svg" width="100%" alt="Toolkit — The Stack" />
 
 <p align="center">
-  <img src="./assets/marquee.svg" width="100%" alt="Tech stack marquee" />
+  <img src="./assets/stack-marquee.svg" width="100%" alt="Tech stack marquee" />
 </p>
 
 <p align="center">

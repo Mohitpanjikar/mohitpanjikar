@@ -461,8 +461,8 @@ def footer():
 
 
 FILES = {
-    "header.svg": header(),
-    "marquee.svg": marquee(),
+    "hero.svg": header(),
+    "stack-marquee.svg": marquee(),
     "linkfolio.svg": linkfolio(),
     "commitchain.svg": commitchain(),
     "footer.svg": footer(),
