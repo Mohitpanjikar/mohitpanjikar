@@ -156,11 +156,7 @@ const mohit = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mohitpanjikar&bg_color=0f0f0f&color=bcbcbc&line=ffffff&point=ffffff&area=true&area_color=ffffff&hide_border=false&border_color=2a2a2a&radius=20&title_color=ffffff&custom_title=Contribution%20graph" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://raw.githubusercontent.com/Mohitpanjikar/Mohitpanjikar/output/github-snake-dark.svg" alt="Snake eating my contributions" />
+  <img width="100%" src="https://raw.githubusercontent.com/Mohitpanjikar/mohitpanjikar/output/github-snake-dark.svg" alt="Snake eating my contributions" />
 </p>
 
 <!-- ═════════════════════════════ CONNECT ═════════════════════════════ -->
