@@ -125,13 +125,50 @@ def stars(points, uid):
     return "".join(out)
 
 
+
+def photo_frame(x, y, size, uid):
+    """Square, rounded frame holding assets/photo.jpg with a slow zoom, sheen, scan line and sparkle."""
+    import base64
+    with open(os.path.join(OUT, "photo.jpg"), "rb") as f:
+        data = base64.b64encode(f.read()).decode()
+    r = 26
+    return f"""
+<defs>
+  <clipPath id="pf{uid}"><rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{r}"/></clipPath>
+  <linearGradient id="pfv{uid}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset=".55" stop-color="#0f0f0f" stop-opacity="0"/><stop offset="1" stop-color="#0f0f0f" stop-opacity=".75"/></linearGradient>
+  <linearGradient id="pfs{uid}" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".13"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+@keyframes kb{{0%,100%{{transform:scale(1.06) translate(0,0)}}50%{{transform:scale(1.16) translate(-8px,6px)}}}}
+@keyframes pscan{{from{{transform:translateY(-90px)}}to{{transform:translateY({size + 90}px)}}}}
+.kb{{transform-box:fill-box;transform-origin:center;animation:kb 16s ease-in-out infinite}}
+.pscan{{animation:pscan 5s linear infinite}}
+</style>
+<rect x="{x - 10}" y="{y - 10}" width="{size + 20}" height="{size + 20}" rx="{r + 8}" fill="none"
+      stroke="#fff" stroke-opacity=".22" stroke-dasharray="4 5"/>
+<g clip-path="url(#pf{uid})" class="fd" style="animation-delay:.2s">
+  <image class="kb" href="data:image/jpeg;base64,{data}" x="{x}" y="{y}" width="{size}" height="{size}"
+         preserveAspectRatio="xMidYMid slice"/>
+  <rect x="{x}" y="{y}" width="{size}" height="{size}" fill="url(#pfv{uid})"/>
+  <rect x="{x}" y="{y}" width="{size}" height="{size}" fill="url(#sheen{uid})"/>
+  <rect class="pscan" x="{x}" y="{y}" width="{size}" height="80" fill="url(#pfs{uid})"/>
+</g>
+<rect x="{x}" y="{y}" width="{size}" height="{size}" rx="{r}" fill="none" stroke="url(#edge{uid})" stroke-width="1.5"/>
+<circle cx="{x + 22}" cy="{y + size - 22}" r="4" fill="#fff"/>
+<circle cx="{x + 22}" cy="{y + size - 22}" r="4" fill="none" stroke="#fff" style="animation:pulse 1.6s ease-out infinite"/>
+<text class="mono" x="{x + 34}" y="{y + size - 18}" font-size="12" fill="#e8e8e8" letter-spacing="1">3:07 AM · STILL SHIPPING</text>
+{sparkle(x + size - 6, y + 6, 1.1, 2.8)}
+"""
+
 # ─────────────────────────── HEADER ───────────────────────────
 def header():
     W, H, u = 1200, 440, "h"
-    roles = ["Full-Stack Developer",
-             "Banking Portals · .NET · React · Oracle",
-             "Mentor to 500+ DSA students",
-             "Building from first principles"]
+    roles = ["AI Engineer",
+             "Building in the AI domain with LLMs",
+             "Java · Spring Boot · React",
+             "Mentor to 500+ DSA students"]
     n = len(roles)
     css = f"""
 @keyframes role{{0%{{opacity:0;transform:translateY(16px)}}4%,21%{{opacity:1;transform:none}}25%,100%{{opacity:0;transform:translateY(-16px)}}}}
@@ -157,18 +194,26 @@ def header():
     body += f'<g clip-path="url(#clip{u})"><ellipse class="drift" cx="210" cy="220" rx="260" ry="200" fill="url(#spot)"/></g>'
     body += stars([(60, 60, 1.2), (330, 40, 1), (1120, 70, 1.4), (1160, 380, 1), (620, 30, .9), (980, 410, 1.2),
                    (90, 390, 1), (300, 400, 1.3), (1060, 210, .9), (760, 420, 1)], u)
-    body += logo(200, 220, 1.0, u)
+    body += photo_frame(40, 66, 310, u)
 
     # status pill
     body += f"""<g class="fu" style="animation-delay:.3s">
 <rect x="{tx}" y="48" width="238" height="30" rx="15" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".35" stroke-dasharray="4 3"/>
 <circle cx="{tx+18}" cy="63" r="4" fill="#fff"/><circle cx="{tx+18}" cy="63" r="4" fill="none" stroke="#fff" style="animation:pulse 1.6s ease-out infinite"/>
 <text class="mono" x="{tx+32}" y="67.5" font-size="12" fill="#bcbcbc" letter-spacing="1">OPEN TO OPPORTUNITIES</text></g>
+<defs><clipPath id="ccclip"><rect x="{tx+250}" y="48" width="186" height="30" rx="15"/></clipPath>
+<linearGradient id="ccglint" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<g class="fu" style="animation-delay:.45s">
+<rect x="{tx+250}" y="48" width="186" height="30" rx="15" fill="#f2f2f2"/>
+<g clip-path="url(#ccclip)"><rect x="{tx+170}" y="44" width="60" height="38" fill="url(#ccglint)" transform="skewX(-20)">
+<animate attributeName="x" values="{tx+170};{tx+470};{tx+470}" keyTimes="0;.35;1" dur="3.5s" repeatCount="indefinite"/></rect></g>
+<g transform="translate({tx+268},63) scale(.55)"><path d="{STAR}" fill="#0f0f0f"><animateTransform attributeName="transform" type="rotate" values="0;90" dur="3s" repeatCount="indefinite"/></path></g>
+<text class="mono" x="{tx+282}" y="67.5" font-size="12" font-weight="700" fill="#0f0f0f" letter-spacing="1">CLAUDE CERTIFIED</text></g>
 <text class="mono fu" style="animation-delay:.4s" x="1160" y="67.5" text-anchor="end" font-size="12" fill="#676767" letter-spacing="1">mohit-dev.tech ↗</text>"""
 
     # eyebrow typed
     body += f"""<g clip-path="url(#typeclip)"><text class="mono" x="{tx}" y="126" font-size="14" fill="#8a8a8a" letter-spacing="3"
- textLength="545">SOFTWARE DEVELOPER · WINJIT TECHNOLOGIES</text></g>"""
+ textLength="345">AI ENGINEER · JAVA · SPRING BOOT</text></g>"""
 
     # name
     body += f"""<text class="sans fu" style="animation-delay:.5s" x="{tx-4}" y="204" font-size="72" font-weight="700"
@@ -181,11 +226,11 @@ def header():
                  f'fill="#bcbcbc"><tspan fill="#676767">→ </tspan>{escape(r)}</text>')
 
     body += (f'<text class="sans fu" style="animation-delay:.8s" x="{tx}" y="292" font-size="15.5" fill="#7c7c7c">'
-             f'Shipping the City Union Bank admin portal by day — side projects by night.</text>')
+             f'Building AI-powered systems, backed by Java Spring Boot and a lot of late nights.</text>')
 
     # pills
     x = tx
-    for i, t in enumerate([".NET", "React", "Node.js", "Oracle", "Redis", "Docker", "Spring Boot", "AWS"]):
+    for i, t in enumerate(["Java", "Spring Boot", "LLMs", "Claude", "React", "Oracle", "Redis", "Docker"]):
         p, w = pill(x, 316, t, 12.5, 30, cls="fu", style=f"animation-delay:{1 + i*0.08:.2f}s")
         body += p
         x += w + 9
@@ -198,7 +243,7 @@ def header():
 <text class="mono" clip-path="url(#cmdclip)" x="{tx+92}" y="390" font-size="13" fill="#d8d8d8">{escape(cmd)}</text>
 <rect class="blink" x="{tx+92}" y="378" width="8" height="15" fill="#fff">
 <animate attributeName="x" values="{tx+92};{tx+92};{tx+94+mono_w(cmd,13):.0f};{tx+94+mono_w(cmd,13):.0f};{tx+92}" keyTimes="0;.1;.45;.9;1" dur="8s" repeatCount="indefinite"/></rect>"""
-    return svg(W, H, body, css, "Mohit Panjikar — Software Developer")
+    return svg(W, H, body, css, "Mohit Panjikar — AI Engineer, Claude Certified")
 
 
 # ─────────────────────── SECTION HEADERS ───────────────────────
@@ -224,7 +269,7 @@ def section(eyebrow, head, tail, idx):
 def marquee():
     W, H = 1200, 128
     rows = [
-        ["C++", "Java", "Python", "SQL", ".NET", "React.js", "Node.js", "Express.js", "Spring Boot", "Next.js", "REST APIs", "Bootstrap"],
+        ["C++", "Java", "Python", "SQL", "LLMs", "Claude", "Generative AI", "React.js", "Node.js", "Express.js", "Spring Boot", "Next.js", "REST APIs", "Bootstrap"],
         ["Oracle DB", "MySQL", "MongoDB", "Redis", "Docker", "AWS", "GCP", "Vercel", "Git", "GitHub", "Postman", "DSA", "OOP", "DBMS", "OS", "CN"],
     ]
     css = "@keyframes mq{from{transform:translateX(0)}to{transform:translateX(var(--d))}}"
@@ -427,7 +472,6 @@ SECTIONS = [
     ("experience", "EXPERIENCE", "The", "Career."),
     ("projects", "CREATIONS", "The", "Craft."),
     ("stack", "TOOLKIT", "The", "Stack."),
-    ("wins", "MILESTONES", "The", "Wins."),
     ("activity", "ACTIVITY", "The", "Numbers."),
     ("connect", "CONNECT", "Let's work", "together."),
 ]
