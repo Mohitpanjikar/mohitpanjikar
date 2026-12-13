@@ -354,26 +354,65 @@ def commitchain():
 
 # ─────────────────────────── FOOTER ───────────────────────────
 def footer():
-    W, H, u = 1200, 330, "f"
-    body = f"<defs>{card_defs(u, W, H)}"
-    body += """<linearGradient id="blade" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".05"/></linearGradient>
-<radialGradient id="halo"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>"""
-    cx, cy = 600, 160
-    body += f'<circle cx="{cx}" cy="{cy}" r="170" fill="url(#halo)"/>'
-    blade = "M0,-58 C14,-80 30,-112 8,-138 C18,-112 4,-88 -10,-62 Z"
-    blades = "".join(f'<path d="{blade}" transform="rotate({i*22.5})" fill="url(#blade)" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>'
-                     for i in range(16))
-    body += (f'<g transform="translate({cx},{cy})"><g>{blades}'
-             f'<animateTransform attributeName="transform" type="rotate" values="0;360" dur="60s" repeatCount="indefinite"/></g>'
-             f'<circle r="150" fill="none" stroke="#fff" stroke-opacity=".12" stroke-dasharray="1 7">'
-             f'<animateTransform attributeName="transform" type="rotate" values="360;0" dur="90s" repeatCount="indefinite"/></circle></g>')
-    body += logo(cx, cy, .42, u, animate=False).replace(
-        f'<circle r="122"', '<circle r="0"').replace('<circle r="104"', '<circle r="0"')
-    body += stars([(200, 80, 1.2), (330, 230, 1), (900, 60, 1.4), (1010, 250, 1), (120, 200, .9), (1080, 140, 1.2)], u)
-    body += (f'<text class="mono" x="{cx}" y="318" text-anchor="middle" font-size="12" fill="#676767" letter-spacing="3">'
-             f'THANKS FOR SCROLLING ✦ SEE YOU IN THE COMMITS</text>')
-    return svg(W, H, body, "", "Footer ornament")
+    """Footer built around assets/hands.png: hands drift together, a spark pulses between the fingertips."""
+    import base64
+    with open(os.path.join(OUT, "hands.png"), "rb") as f:
+        data = base64.b64encode(f.read()).decode()
+    W, H = 1200, 545
+    iw, ih, ix, iy = 860, 484, 170, 0          # image box (source is 736x414)
+    gx, gy = ix + 380 * iw / 736, iy + 207 * iw / 736   # gap between fingertips
+    img_def = f'<image id="hands" href="data:image/png;base64,{data}" x="{ix}" y="{iy}" width="{iw}" height="{ih}"/>'
+    img = '<use href="#hands"/>'
+    css = """
+@keyframes reachL{0%,100%{transform:translateX(0)}50%{transform:translateX(9px)}}
+@keyframes reachR{0%,100%{transform:translateX(0)}50%{transform:translateX(-9px)}}
+@keyframes scan{from{transform:translateY(-120px)}to{transform:translateY(560px)}}
+@keyframes spark{0%,100%{opacity:.55;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@keyframes ray{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes rise{0%{opacity:0;transform:translate(0,0)}20%{opacity:.9}100%{opacity:0;transform:translate(var(--dx),-70px)}}
+.L{animation:reachL 4s ease-in-out infinite}
+.R{animation:reachR 4s ease-in-out infinite}
+.scan{animation:scan 6s linear infinite}
+.sp{transform-box:fill-box;transform-origin:center;animation:spark 4s ease-in-out infinite}
+.ray{animation:ray 4s ease-in-out infinite}
+"""
+    body = f"""<defs>{img_def}
+<linearGradient id="vig" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#000"/><stop offset=".14" stop-color="#fff"/><stop offset=".86" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<linearGradient id="vfade" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#000"/><stop offset=".16" stop-color="#fff"/><stop offset=".8" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<mask id="edge"><rect x="{ix}" y="{iy}" width="{iw}" height="{ih}" fill="url(#vig)"/></mask>
+<mask id="edge2"><rect x="{ix}" y="{iy}" width="{iw}" height="{ih}" fill="url(#vfade)"/></mask>
+<clipPath id="cl"><rect x="0" y="0" width="{gx:.0f}" height="{H}"/></clipPath>
+<clipPath id="cr"><rect x="{gx:.0f}" y="0" width="{W}" height="{H}"/></clipPath>
+<radialGradient id="glow"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".25" stop-color="#fff" stop-opacity=".55"/>
+  <stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".10"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="fglow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<g mask="url(#edge)"><g mask="url(#edge2)">
+  <g clip-path="url(#cl)"><g class="L">{img}</g></g>
+  <g clip-path="url(#cr)"><g class="R">{img}</g></g>
+  <rect class="scan" x="{ix}" y="0" width="{iw}" height="110" fill="url(#band)"/>
+</g></g>
+<g transform="translate({gx:.1f},{gy:.1f})">
+  <circle r="50" fill="url(#glow)" opacity=".22" class="sp"/>
+  <g class="ray" stroke="#fff" stroke-linecap="round" filter="url(#fglow)">
+    <path d="M-34 0H34" stroke-width="2"/><path d="M0 -20V20" stroke-width="1.5"/></g>
+  <g class="ray" stroke="#fff" stroke-linecap="round" opacity=".8">
+    <path d="M-26 0H26" stroke-width="1.2"/><path d="M0 -14V14" stroke-width="1"/></g>
+  <circle r="7" fill="#fff" filter="url(#fglow)" class="sp"/>
+  <circle r="3.2" fill="#fff"/>
+"""
+    for i, (dx, delay) in enumerate([(-18, 0), (14, .7), (-6, 1.4), (22, 2.1), (-24, 2.8), (6, 3.5)]):
+        body += (f'<circle r="{1.4 + (i % 3) * .5}" fill="#fff" '
+                 f'style="--dx:{dx}px;animation:rise 4.2s ease-out {delay}s infinite;opacity:0"/>')
+    body += "</g>"
+    body += stars([(90, 120, 1.1), (260, 430, 1), (1110, 90, 1.3), (1000, 430, 1), (60, 330, .9), (1150, 300, 1.1)], "f")
+    body += (f'<text class="mono" x="{W/2}" y="{H-14}" text-anchor="middle" font-size="13" fill="#676767" '
+             f'letter-spacing="3.5">THANKS FOR SCROLLING ✦ SEE YOU IN THE COMMITS</text>')
+    return svg(W, H, body, css, "Two hands reaching — thanks for scrolling")
 
 
 FILES = {
