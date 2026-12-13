@@ -248,19 +248,17 @@ def header():
 
 # ─────────────────────── SECTION HEADERS ───────────────────────
 def section(eyebrow, head, tail, idx):
-    W, H, u = 1200, 132, f"s{idx}"
+    W, H, u = 1200, 96, f"s{idx}"
     body = f"""<defs>
 <linearGradient id="ln{u}" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
 <linearGradient id="sh{u}" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="220" y2="0">
   <stop offset="0" stop-color="#e2e2e2"/><stop offset=".42" stop-color="#e2e2e2"/><stop offset=".5" stop-color="#fff"/><stop offset=".58" stop-color="#e2e2e2"/><stop offset="1" stop-color="#e2e2e2"/>
   <animateTransform attributeName="gradientTransform" type="translate" values="-400 0;1000 0" dur="5s" begin="{idx*0.4}s" repeatCount="indefinite"/>
 </linearGradient></defs>"""
-    p, _ = pill(64, 14, eyebrow, 12, 28, color="#bcbcbc", cls="fu")
-    body += p
-    body += sparkle(32, 88, 1.15, 3, idx * 0.3)
-    body += (f'<text class="sans fu" style="animation-delay:.15s" x="62" y="106" font-size="50" font-weight="600" '
+    body += sparkle(32, 52, 1.15, 3, idx * 0.3)
+    body += (f'<text class="sans fu" style="animation-delay:.15s" x="62" y="70" font-size="50" font-weight="600" '
              f'fill="url(#sh{u})">{escape(head)}<tspan fill="#676767"> {escape(tail)}</tspan></text>')
-    body += (f'<path d="M0 129 H1200" pathLength="1" stroke="url(#ln{u})" stroke-width="1.2" class="draw" '
+    body += (f'<path d="M0 93 H1200" pathLength="1" stroke="url(#ln{u})" stroke-width="1.2" class="draw" '
              f'style="animation-delay:.3s;animation-duration:2.6s"/>')
     return svg(W, H, body, "", f"{eyebrow} — {head} {tail}")
 
@@ -476,7 +474,7 @@ SECTIONS = [
     ("connect", "CONNECT", "Let's work", "together."),
 ]
 for i, (name, eb, h, t) in enumerate(SECTIONS):
-    FILES[f"section-{name}.svg"] = section(eb, h, t, i)
+    FILES[f"heading-{name}.svg"] = section(eb, h, t, i)
 
 for name, content in FILES.items():
     with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:

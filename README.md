@@ -10,15 +10,8 @@
   <img src="https://img.shields.io/badge/AI%20Engineer-0f0f0f?style=for-the-badge" alt="AI Engineer" />
 </p>
 
-<p align="center">
-  <a href="http://mohit-dev.tech/"><img src="https://img.shields.io/badge/Portfolio-0f0f0f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/mohitpanjikar/"><img src="https://img.shields.io/badge/LinkedIn-0f0f0f?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:mohitpanjikar21@gmail.com"><img src="https://img.shields.io/badge/Email-0f0f0f?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Mohitpanjikar?tab=repositories"><img src="https://img.shields.io/badge/Repos-0f0f0f?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
-</p>
-
 <!-- ═════════════════════════════ ABOUT ═════════════════════════════ -->
-<img src="./assets/section-about.svg" width="100%" alt="About me — The Story" />
+<img src="./assets/heading-about.svg" width="100%" alt="About me — The Story" />
 
 <table>
   <tr>
@@ -48,7 +41,7 @@
 </table>
 
 <!-- ═════════════════════════════ EXPERIENCE ═════════════════════════════ -->
-<img src="./assets/section-experience.svg" width="100%" alt="Experience — The Career" />
+<img src="./assets/heading-experience.svg" width="100%" alt="Experience — The Career" />
 
 <table>
   <tr>
@@ -89,7 +82,7 @@
 </details>
 
 <!-- ═════════════════════════════ PROJECTS ═════════════════════════════ -->
-<img src="./assets/section-projects.svg" width="100%" alt="Creations — The Craft" />
+<img src="./assets/heading-projects.svg" width="100%" alt="Creations — The Craft" />
 
 <p align="center">
   <a href="https://github.com/Mohitpanjikar/CommitChain"><img src="./assets/commitchain.svg" width="49%" alt="CommitChain — view repo" /></a>
@@ -108,7 +101,7 @@
 </details>
 
 <!-- ═════════════════════════════ STACK ═════════════════════════════ -->
-<img src="./assets/section-stack.svg" width="100%" alt="Toolkit — The Stack" />
+<img src="./assets/heading-stack.svg" width="100%" alt="Toolkit — The Stack" />
 
 <p align="center">
   <img src="./assets/stack-marquee.svg" width="100%" alt="Tech stack marquee" />
@@ -120,7 +113,7 @@
 </p>
 
 <!-- ═════════════════════════════ ACTIVITY ═════════════════════════════ -->
-<img src="./assets/section-activity.svg" width="100%" alt="Activity — The Numbers" />
+<img src="./assets/heading-activity.svg" width="100%" alt="Activity — The Numbers" />
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohitpanjikar&layout=compact&langs_count=8&bg_color=0f0f0f&title_color=ffffff&text_color=bcbcbc&border_color=2a2a2a&border_radius=20" alt="Top languages" />
@@ -131,7 +124,7 @@
 </p>
 
 <!-- ═════════════════════════════ CONNECT ═════════════════════════════ -->
-<img src="./assets/section-connect.svg" width="100%" alt="Connect — Let's work together" />
+<img src="./assets/heading-connect.svg" width="100%" alt="Connect — Let's work together" />
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for scrolling" />
